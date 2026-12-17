@@ -18,7 +18,7 @@ anything else.
 ├── HOME.md                    ← (optional) card dashboard: priorities, week agenda, deadlines, graded work, roles (private)
 ├── tasks/                     ← (optional) one note per non-assessment task; TASKS.md explains (private)
 ├── reviews/                   ← (optional) weekly reviews, <date>.md, written by weekly-review (private)
-├── .claude/skills/            ← setup-workspace (runs the other setup skills), setup-year, sync-moodle, add-module, whats-due, weekly-review, setup-obsidian, create-flashcards, exam-practice, create-study-timetable, setup-careers, find-roles, prep-application
+├── .claude/skills/            ← setup-workspace (runs the other setup skills), setup-year, sync-moodle, add-module, whats-due, weekly-review, setup-obsidian, create-flashcards, exam-practice, create-study-timetable, setup-careers, find-roles, prep-application, setup-tutor
 ├── concepts/                  ← (optional) one note per idea (theorem, method, proof technique), linked to every module
 │                                 it appears in, so the graph shows how modules connect (private, git-ignored)
 ├── timetable/                 ← (optional) study timetable: TIMETABLE.md + blocks/ calendar notes + generated deadlines/ (private, git-ignored)

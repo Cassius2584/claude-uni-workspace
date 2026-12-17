@@ -19,7 +19,7 @@ Check, and tell the student in one short list what's done and what's next:
 - **Obsidian:** `.obsidian/` exists (the folder has been opened as a vault) and `.obsidian/snippets/dashboard.css`
   exists (setup-obsidian has run).
 - **Year:** `projects/PROFILE.md` exists and at least one module folder (setup-year has run).
-- **Extras:** `HOME.md`, `tasks/TASKS.md`, `timetable/`, any `flashcards/`, `careers/BRIEF.md`.
+- **Extras:** `HOME.md`, `tasks/TASKS.md`, `timetable/`, any `flashcards/`, `careers/BRIEF.md`, `~/.config/crew-room/profile.json` (Tutor).
 
 ## 1. Open the vault in Obsidian
 If `.obsidian/` doesn't exist, ask them to open Obsidian → **Open folder as vault** → this folder, and wait until they
@@ -47,6 +47,7 @@ Ask once which of these they want now. Each can also be added later by asking, a
 | **Flashcards** for exam-heavy modules | Invoke `create-flashcards` once per module they pick |
 | **Weekly review** on Sunday evenings | Invoke `weekly-review` and follow its "Schedule it" section |
 | **Careers** (grad roles, internships, placements) | Invoke `setup-careers` |
+| **Tutor** (voice-and-whiteboard tutor app that reads your module notes; Mac only) | Invoke `setup-tutor`. Best after at least one module exists; it converts their course materials into chapter notes and needs the student to publish and install the app |
 
 Do them one at a time, in the order they chose. After each, re-add the matching HOME card or pill if HOME exists.
 

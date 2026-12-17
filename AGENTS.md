@@ -63,6 +63,7 @@ that task:
 | "set up careers", "help me find grad jobs" | [.claude/skills/setup-careers/SKILL.md](.claude/skills/setup-careers/SKILL.md) |
 | "find roles", "run my job search" | [.claude/skills/find-roles/SKILL.md](.claude/skills/find-roles/SKILL.md) |
 | "help me apply to X", "cover letter for X" | [.claude/skills/prep-application/SKILL.md](.claude/skills/prep-application/SKILL.md) |
+| "set up the tutor", "convert my slides for the tutor" | [.claude/skills/setup-tutor/SKILL.md](.claude/skills/setup-tutor/SKILL.md) |
 
 ## 3. What differs outside Claude Code
 - **Browser steps** (Moodle and unit catalogue logins in `setup-year`) need a browser tool that the student can

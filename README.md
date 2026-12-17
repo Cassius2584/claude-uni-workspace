@@ -14,6 +14,7 @@ plain Markdown on your own computer, so the files are the memory rather than a c
 | **Modules and deadlines** | "set up" · "refresh Moodle" · "what's due?" | One folder per module (spec, outcomes, timetable, log), every assessment as a note, a year-wide deadline board, weekly Moodle updates |
 | **Obsidian dashboards** | "set up Obsidian" | Card-style pages in the AnuPpuccin theme, opening in Reading view: HOME (priorities, week agenda, deadlines, graded work, roles), plus DEADLINES, TASKS, careers, the timetable and every module page. A colour-coded graph with a local-graph sidebar |
 | **Home dashboard and tasks** | "task: email my supervisor by Fri" | A HOME page with this week's calendar, your priorities, deadlines in the next 14 days, graded work and roles to apply to, plus task notes |
+| **Tutor** (optional, Mac only) | "set up the tutor" | Converts your slides, PDFs and notes into Markdown chapter notes, then sets up [Tutor](https://github.com/Cassius2584/tutor): a voice-and-whiteboard tutor app that reads them. You publish and install the app yourself |
 | **Study timetable** | "make me a study timetable" | Study blocks fitted around lectures and your commitments, shown in Obsidian's calendar, clash-checked |
 | **Flashcards** | "make flashcards for MA32064" | Definitions, theorem statements and proof ideas from your notes, one subdeck per chapter, plus a page saying which proofs to learn. Optional concept notes link ideas across modules in the graph |
 | **Exam practice** | "quiz me on MA32064" | Past-paper and exam-style questions; send a photo of your handwritten answer and it's marked like an exam |
@@ -53,7 +54,7 @@ university, and other VLEs (Canvas, Blackboard) should work with minor guidance.
      and **Enable** (nothing is installed without your click);
    - **your year:** it asks for your university, degree and VLE, opens Moodle, and waits while **you** log in (it
      never types your password), shows you the modules it found, and builds everything once you confirm;
-   - **extras**, if you want them: HOME dashboard and tasks, study timetable, flashcards, weekly review, careers.
+   - **extras**, if you want them: HOME dashboard and tasks, study timetable, flashcards, weekly review, careers, the Tutor app.
 
    Interrupted? Say "set up" again and it carries on where it stopped.
 5. **Next time**, open the `uni-workspace` folder in the Code tab and in Obsidian, and just talk ("what's due?",
@@ -246,6 +247,7 @@ scheduling (automatic runs). A plain chat window (claude.ai, ChatGPT) can explai
 | `.claude/skills/create-flashcards/` | Flashcards (Spaced Repetition, Anki optional), proof tiers and concept notes; builders in `scripts/` |
 | `.claude/skills/exam-practice/` | Exam-style questions, photo answers marked against a pre-written scheme, practice log |
 | `.claude/skills/weekly-review/` | Sunday review of the week ahead → `reviews/<date>.md` |
+| `.claude/skills/setup-tutor/` | "Set up the tutor": converts your course materials into chapter notes, helps you publish and install the [Tutor](https://github.com/Cassius2584/tutor) Mac app, writes its profile |
 | `.claude/skills/setup-careers/`, `find-roles/`, `prep-application/`, `employer-insights/` | Careers brief, scheduled role search, per-application prep, who gets hired and your odds |
 | `projects/_template/` | `MODULE.md`, `assessment.md`, `PROFILE.md`, and the `DEADLINES.md` and `HOME.md` dashboards (tables inline) |
 | `tasks/_template/` | `TASKS.md` (dashboard with inline views, plus the rules) and `task.md` |
