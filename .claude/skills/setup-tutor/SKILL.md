@@ -18,8 +18,8 @@ Check, and say which is missing. Don't install anything for them.
 - **A Mac** (`uname` says Darwin). Tutor is Mac-only; the iPad is only a second screen. If it isn't a Mac, stop and say so.
 - **The Claude desktop app**, able to publish artifacts and install one as an app.
 - **Claude Code signed in** (it is, if this session runs). Note the path from `command -v claude` for the profile.
-- **Chrome** (`/Applications/Google Chrome.app` exists). Needed for the voice window. Without it Tutor still works
-  as text and handwriting; say that and carry on.
+- **Chrome** (`/Applications/Google Chrome.app` exists). Only needed for Claude's experimental voice. Without it Tutor still
+  works as text and handwriting; say that and carry on.
 - **This is the workspace folder** and `projects/` has at least one module (`projects/PROFILE.md`). If not, say "set
   up" first (`setup-workspace`).
 - **The Tutor repo.** If `~/projects/tutor/tutor.html` or a clone nearby doesn't exist, ask where to put it and
@@ -123,12 +123,12 @@ Keys to set (spec: `shared/profile.md` in the Tutor repo):
     "studyFolder": "<absolute path of this workspace>",
     "timetable": "obsidian-full-calendar",
     "artifactUrl": "<the claude.ai link from step 2>"
-  },
-  "voice": { "provider": "claude" }
+  }
 }
 ```
 
 - `locale`: from the student's PROFILE.md or ask.
+- Leave `voice` out: the default is `none` (no voice). Don't write a voice provider.
 - `tutor.artifactUrl` must be a `https://claude.ai/artifact/<id>` link; Tutor ignores anything else.
 - `tutor.timetable`: `"obsidian-full-calendar"` if `timetable/blocks/` exists in the workspace, else `"none"`.
   Tutor also switches it on itself when the study folder has `timetable/blocks/`.
@@ -147,14 +147,14 @@ Tell them, briefly:
 2. Start a session. If the study folder isn't set it asks with a folder picker (or use Choose study folder under
    "Notes and timetable" in the side panel): choose this workspace folder. The start sheet then says "Linked to
    your vault", each module is offered as a topic, and blocks from `timetable/blocks/` appear if present.
-3. Press **Voice** (next to Mute, or "Voice window (Claude's voice)" in the menu bar item). If the artifact link
-   isn't in the profile, the side panel opens with a field to paste it and a Save button. Tutor then opens a small
-   Chrome window in the bottom-left corner of the main screen at the artifact link: Claude's own voices and dictation only work in a normal browser tab of claude.ai, not inside an
-   installed-app window. They may need to sign in to claude.ai in that Chrome and **allow the microphone**.
-4. Keep that window open and not minimised, where they can see it. It can sit behind other windows; it is
-   unconfirmed whether it keeps working when fully covered, so if speech stops, bring it forward. Talk with the
-   window's **Talk** button, or Space while the window is focused. Voice again, the menu bar item or the window's
-   **Turn off** button closes it. `"voice": {"provider": "none"}` is text only; `voice.browser` changes the browser.
+3. Voice is optional and off by default. Tell them the three tiers in two sentences: Tutor works fully with typing,
+   photos and handwriting; for real voice the recommended route is Google Chirp (a Google Cloud project with billing
+   enabled, free within the free tier; `docs/ADVANCED-VOICE.md` in the Tutor repo), and Claude's experimental voice
+   needs no setup: open the artifact link in Chrome (or the Claude desktop app's main window) while the app runs,
+   press **Start voice** in the strip above the message box, and answer with the **Talk** button or Control+Option+M
+   (double-tap fn is unconfirmed). It can rate-limit, needs the page open and visible, and isn't offered on iPad or
+   Safari. They may need to **allow the microphone** in Chrome.
+4. Don't change the voice settings for them; `README.md` in the Tutor repo has the details.
 5. Voice isn't available on iPad, which is a writing and second screen only (`docs/IPAD.md` in the Tutor repo).
 
 ## 5. Finish
