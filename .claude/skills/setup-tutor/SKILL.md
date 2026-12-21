@@ -104,11 +104,14 @@ proof sessions need them.
 
 ## 2. Publish and install Tutor
 1. **Publish.** Ask first: "I'll publish Tutor as a private app in your Claude account (only you can see it). OK?"
-   Then, if this session has an artifact publishing tool, publish `<path>/tutor.html` yourself (title "Tutor"; it
-   starts private) and keep the claude.ai link it returns, so they have nothing to copy. If you have no such tool,
-   **(student)** ask them to start a normal chat in the Claude desktop app with the Tutor folder added, say "publish
-   the file tutor.html as an artifact", and paste you the link. (Not tested end to end with a new user.)
-2. **(student) Install.** Tell them to open the artifact and choose **Install as Mac app** from its menu. It asks for
+   Then, if this session has an artifact publishing tool, publish `<path>/tutor.html` yourself (served as `index.html`, title
+   "Tutor"; it starts private) and keep the claude.ai link it returns, so they have nothing to copy. Call the artifact
+   guide first, and read the file in full as the tool requires (about 480 KB: do it in chunks and tell them it will
+   take a minute). If you have no such tool,
+   **(student)** ask them to start a normal chat in the Claude desktop app, attach or add the Tutor folder (say you're
+   not sure of the exact buttons if you aren't), say "publish the file tutor.html as an artifact", and paste you the link. (Not tested end to end with a new user.)
+2. **(student) Install.** Tell them to open the artifact and look for **Install as Mac app** in the artifact's menu (say you're not sure exactly
+   where it sits). It asks for
    `full-access`, `menu-bar` and `shortcuts`. Explain in one line what `full-access` means (the app can run
    processes and read files on their Mac, such as the Claude CLI) and that the Tutor README's Privacy section has the
    detail; they can read `tutor.html` first. Don't approve the prompt for them.
