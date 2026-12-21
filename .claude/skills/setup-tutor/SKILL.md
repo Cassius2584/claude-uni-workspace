@@ -10,8 +10,11 @@ reads Markdown in a study folder, and here that folder is this workspace. The wo
 conventions, not code: nothing here calls Tutor and Tutor runs none of these skills. This skill does the setup that
 connects them. Repo and install guide: https://github.com/Cassius2584/tutor (`docs/INSTALL.md`, `docs/UNI-WORKSPACE.md`).
 
+**Assume the student has never used a terminal or written code.** Do every command yourself and never ask them to
+open a terminal, edit a file or paste anything but chat messages. Use plain words and keep it friendly and brief.
+
 Do the steps in order, say what's done and what's next in one short list at the start, and skip what's already
-done. Steps marked **(student)** need the student to click or approve something; wait for them.
+done. Steps marked **(student)** need the student to click or approve something: say exactly what to click, then wait.
 
 ## 0. Prerequisites
 Check, and say which is missing. Don't install anything for them.
@@ -22,8 +25,11 @@ Check, and say which is missing. Don't install anything for them.
   works as text and handwriting; say that and carry on.
 - **This is the workspace folder** and `projects/` has at least one module (`projects/PROFILE.md`). If not, say "set
   up" first (`setup-workspace`).
-- **The Tutor repo.** If `~/projects/tutor/tutor.html` or a clone nearby doesn't exist, ask where to put it and
-  `git clone https://github.com/Cassius2584/tutor.git` there. Never run anything from it except `git`.
+- **The Tutor repo.** If `~/tutor/tutor.html` (or `~/projects/tutor/tutor.html`, or a clone nearby) doesn't exist,
+  download it yourself: check `git --version` and set git up if it's missing (macOS: `xcode-select --install`, they
+  click **Install** in Apple's dialog; no GitHub account is needed, the repo is public), then
+  `git clone https://github.com/Cassius2584/tutor.git ~/tutor` (home folder, not iCloud or OneDrive) and tell them
+  where it went. Keep the `.git` folder: it's how "update Tutor" works later. Never run anything from it except `git`.
 
 ## 1. Course materials → Markdown
 Ask where the course materials are (PDFs, slides, handouts, notes, past papers; a folder, Downloads, Moodle
@@ -96,15 +102,17 @@ and anything that looked wrong in the source. Ask them to check one chapter agai
 the next module. A module with no `chapters/` still works in Tutor for free chat, but the Results panel, learn and
 proof sessions need them.
 
-## 2. Publish and install Tutor **(student)**
-Only the student can do this: it uses their Claude account and a permission prompt.
-1. Tell them to ask Claude in the desktop app (not this session) to **publish `<path>/tutor.html` as an artifact**, or
-   to publish it from the file menu if their app offers that. It stays private to them.
-2. Open the artifact, then **install as a Mac app** from the artifact's menu. It asks for `full-access`,
-   `menu-bar` and `shortcuts`. Explain in one line each what `full-access` means (the app can run processes and read
-   files on their Mac, such as the Claude CLI) and that the Tutor README's Privacy section has the detail; they can
-   read `tutor.html` first. Don't approve the prompt for them.
-3. Ask them to paste the artifact's **claude.ai link**. You need it for the profile.
+## 2. Publish and install Tutor
+1. **Publish.** Ask first: "I'll publish Tutor as a private app in your Claude account (only you can see it). OK?"
+   Then, if this session has an artifact publishing tool, publish `<path>/tutor.html` yourself (title "Tutor"; it
+   starts private) and keep the claude.ai link it returns, so they have nothing to copy. If you have no such tool,
+   **(student)** ask them to start a normal chat in the Claude desktop app with the Tutor folder added, say "publish
+   the file tutor.html as an artifact", and paste you the link. (Not tested end to end with a new user.)
+2. **(student) Install.** Tell them to open the artifact and choose **Install as Mac app** from its menu. It asks for
+   `full-access`, `menu-bar` and `shortcuts`. Explain in one line what `full-access` means (the app can run
+   processes and read files on their Mac, such as the Claude CLI) and that the Tutor README's Privacy section has the
+   detail; they can read `tutor.html` first. Don't approve the prompt for them.
+3. Get the artifact's **claude.ai link** if you didn't get it in step 1. You need it for the profile.
 
 ## 3. Write the profile
 `~/.config/crew-room/profile.json`. **Never overwrite an existing file.** If it exists, read it, tell the student
@@ -157,7 +165,13 @@ Tell them, briefly:
 4. Don't change the voice settings for them; `README.md` in the Tutor repo has the details.
 5. Voice isn't available on iPad, which is a writing and second screen only (`docs/IPAD.md` in the Tutor repo).
 
-## 5. Finish
+## 5. Updating later
+If they say "update Tutor": `git pull` in the Tutor folder (if `git status` shows changes of theirs, say so and ask
+first), tell them what changed in a line or two, and, only if they agree, publish `tutor.html` as a **new version of
+their existing artifact** so the link stays the same and the installed app updates (the artifact's slug is in
+`tutor.artifactUrl` in the profile). If you can't republish, tell them to ask a normal chat in the Claude app.
+
+## 6. Finish
 Reply with: which modules were converted (chapters per module), what was skipped, the profile keys written or
 merged, which steps are waiting on the student (publish and install, microphone, picking the folder) and the first
 thing to try ("start a session on <module>, type Learn"). Mention that nothing has been tested end to end on a fresh
